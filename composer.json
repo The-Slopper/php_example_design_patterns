@@ -1,6 +1,6 @@
 {
   "name": "example/php-example-design-patterns",
-  "description": "Demonstracao de padroes de projeto isolando regras de negocio da infraestrutura.",
+  "description": "Demonstration of design patterns isolating business rules from infrastructure.",
   "type": "project",
   "license": "MIT",
   "keywords": ["reference", "example", "platform"],
